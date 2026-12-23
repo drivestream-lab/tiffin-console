@@ -1,0 +1,7 @@
+{
+  "portal_name": "my-portal",
+  "portal_description": "Operations portal BFF",
+  "default_port": "3000",
+  "upstream_service_name": "example-service",
+  "auth_mode": ["dev-stub", "jwt-upstream"]
+}
